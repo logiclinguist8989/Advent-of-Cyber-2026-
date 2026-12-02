@@ -13,7 +13,7 @@ Throughout this event, I am documenting my investigations, technical approaches,
 | Day | Challenge | Focus Area | Difficulty | Progress |
 |:---:|---|---|:---:|:---:|
 | 01 | [Who's Home?](Day-01-Whos-Home/) | Windows User Account Auditing & Event Logs | Easy | Completed |
-| 02 | Upcoming | To be updated | — | Pending |
+| 02 | [Key Under the Mat](Day-02-Key-Under-the-Mat/) | Password Security, Credential Hygiene & Password Management | Easy | Completed |
 | 03 | Upcoming | To be updated | — | Pending |
 | 04 | Upcoming | To be updated | — | Pending |
 | 05 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I am documenting my investigations, technical approaches,
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current progress:** 1 of 24 challenges documented.
+**Current progress:** 2 of 24 challenges documented.
 
 ## Repository Structure
 
@@ -49,7 +49,7 @@ Advent-of-Cyber-2026/
 ├── Day-01-Whos-Home/
 │   └── README.md
 │
-├── Day-02-Challenge-Name/
+├── Day-02-Key-Under-the-Mat/
 │   └── README.md
 │
 ├── Day-03-Challenge-Name/
@@ -74,6 +74,7 @@ The event provides an opportunity to explore and practice different areas of cyb
 | Digital Forensics | Evidence analysis and investigation |
 | Ethical Hacking | Reconnaissance, enumeration, and assessment |
 | Incident Response | Investigation, containment, and remediation |
+| Password Security | Password strength, credential hygiene, password managers, and MFA |
 
 *The actual topics covered will be updated as I complete each challenge.*
 
@@ -120,4 +121,3 @@ Interested in cybersecurity, network security, security operations, threat detec
 ---
 
 *Documenting the process. Understanding the threats. Building practical security skills.*
-
