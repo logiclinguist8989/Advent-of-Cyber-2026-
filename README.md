@@ -1,0 +1,123 @@
+# Advent of Cyber 2026
+
+**A hands-on cybersecurity learning journey | TryHackMe**
+
+This repository documents my participation in **[TryHackMe Advent of Cyber 2026](https://tryhackme.com/)**, a practical cybersecurity learning event designed to develop security knowledge through daily challenges and hands-on exercises.
+
+Throughout this event, I am documenting my investigations, technical approaches, findings, and key takeaways to strengthen my understanding of cybersecurity and develop practical problem-solving skills.
+
+---
+
+## Progress Tracker
+
+| Day | Challenge | Focus Area | Difficulty | Progress |
+|:---:|---|---|:---:|:---:|
+| 01 | [Who's Home?](Day-01-Whos-Home/) | Windows User Account Auditing & Event Logs | Easy | Completed |
+| 02 | Upcoming | To be updated | — | Pending |
+| 03 | Upcoming | To be updated | — | Pending |
+| 04 | Upcoming | To be updated | — | Pending |
+| 05 | Upcoming | To be updated | — | Pending |
+| 06 | Upcoming | To be updated | — | Pending |
+| 07 | Upcoming | To be updated | — | Pending |
+| 08 | Upcoming | To be updated | — | Pending |
+| 09 | Upcoming | To be updated | — | Pending |
+| 10 | Upcoming | To be updated | — | Pending |
+| 11 | Upcoming | To be updated | — | Pending |
+| 12 | Upcoming | To be updated | — | Pending |
+| 13 | Upcoming | To be updated | — | Pending |
+| 14 | Upcoming | To be updated | — | Pending |
+| 15 | Upcoming | To be updated | — | Pending |
+| 16 | Upcoming | To be updated | — | Pending |
+| 17 | Upcoming | To be updated | — | Pending |
+| 18 | Upcoming | To be updated | — | Pending |
+| 19 | Upcoming | To be updated | — | Pending |
+| 20 | Upcoming | To be updated | — | Pending |
+| 21 | Upcoming | To be updated | — | Pending |
+| 22 | Upcoming | To be updated | — | Pending |
+| 23 | Upcoming | To be updated | — | Pending |
+| 24 | Upcoming | To be updated | — | Pending |
+
+**Current progress:** 1 of 24 challenges documented.
+
+## Repository Structure
+
+```text
+Advent-of-Cyber-2026/
+│
+├── README.md
+│
+├── Day-01-Whos-Home/
+│   └── README.md
+│
+├── Day-02-Challenge-Name/
+│   └── README.md
+│
+├── Day-03-Challenge-Name/
+│   └── README.md
+│
+└── ...
+```
+
+Each challenge has its own directory containing a dedicated write-up. This keeps the documentation organized, easy to navigate, and suitable for future reference.
+
+## Technical Areas
+
+The event provides an opportunity to explore and practice different areas of cybersecurity, including:
+
+| Area | Learning Focus |
+|---|---|
+| Network Security | Network analysis, protocols, and attack techniques |
+| Windows Security | User accounts, permissions, and event logs |
+| Linux Security | System administration and security configurations |
+| Security Operations | Log analysis, monitoring, and threat detection |
+| Web Application Security | Vulnerability identification and security testing |
+| Digital Forensics | Evidence analysis and investigation |
+| Ethical Hacking | Reconnaissance, enumeration, and assessment |
+| Incident Response | Investigation, containment, and remediation |
+
+*The actual topics covered will be updated as I complete each challenge.*
+
+## Documentation Approach
+
+Each daily write-up aims to cover:
+
+1. **Challenge Overview** — Objective and background.
+2. **Learning Objectives** — Concepts and skills explored.
+3. **Technical Walkthrough** — Investigation steps and methodology.
+4. **Tools and Techniques** — Technologies and commands used.
+5. **Findings and Analysis** — Observations and technical results.
+6. **Security Insights** — Lessons and defensive implications.
+7. **Conclusion** — Summary of the challenge and learning outcomes.
+
+The emphasis is on understanding the underlying concepts and documenting the investigation process, rather than simply collecting challenge answers.
+
+## Learning Goals
+
+- Improve practical cybersecurity and network security skills.
+- Develop familiarity with security tools and investigation workflows.
+- Strengthen Windows and Linux security knowledge.
+- Understand common attack techniques and defensive measures.
+- Build analytical and problem-solving abilities.
+- Maintain consistent technical documentation.
+- Build a practical foundation for a career in cybersecurity.
+
+## Disclaimer
+
+This repository is intended for educational and knowledge-sharing purposes. It contains personal learning notes and documentation based on authorized TryHackMe training environments.
+
+All security testing and techniques should be performed only on systems where explicit authorization has been granted.
+
+## About
+
+**Ayush Hamal**  
+B.Tech.Ed. Information Technology | Nepal
+
+Interested in cybersecurity, network security, security operations, threat detection, and infrastructure security.
+
+- GitHub: [@logiclinguist8989](https://github.com/logiclinguist8989)
+- Platform: [TryHackMe](https://tryhackme.com/)
+
+---
+
+*Documenting the process. Understanding the threats. Building practical security skills.*
+
