@@ -4,7 +4,7 @@
 
 This repository documents my participation in **[TryHackMe Advent of Cyber 2026](https://tryhackme.com/)**, a practical cybersecurity learning event designed to develop security knowledge through daily challenges and hands-on exercises.
 
-Throughout this event, I am documenting my investigations, technical approaches, findings, and key takeaways to strengthen my understanding of cybersecurity and develop practical problem-solving skills.
+Throughout this event, I document my investigations, technical approaches, findings, and key takeaways to strengthen my understanding of cybersecurity and develop practical problem-solving skills.
 
 ---
 
@@ -13,8 +13,8 @@ Throughout this event, I am documenting my investigations, technical approaches,
 | Day | Challenge | Focus Area | Difficulty | Progress |
 |:---:|---|---|:---:|:---:|
 | 01 | [Who's Home?](Day-01-Whos-Home/) | Windows User Account Auditing & Event Logs | Easy | Completed |
-| 02 | [Key Under the Mat](Day-02-Key-Under-the-Mat/) | Password Security, Credential Hygiene & Password Management | Easy | Completed |
-| 03 | Upcoming | To be updated | — | Pending |
+| 02 | [Key Under the Mat](Day-02-Key-Under-the-Mat/) | Password Security & Credential Management | Easy | Completed |
+| 03 | [Gone Phishing](Day-03-Gone-Phishing/) | Phishing Analysis & Email Security | Easy | Completed |
 | 04 | Upcoming | To be updated | — | Pending |
 | 05 | Upcoming | To be updated | — | Pending |
 | 06 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,9 @@ Throughout this event, I am documenting my investigations, technical approaches,
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current progress:** 2 of 24 challenges documented.
+**Current Progress:** 3 of 24 challenges completed (12.5%).
+
+---
 
 ## Repository Structure
 
@@ -52,13 +54,16 @@ Advent-of-Cyber-2026/
 ├── Day-02-Key-Under-the-Mat/
 │   └── README.md
 │
-├── Day-03-Challenge-Name/
+├── Day-03-Gone-Phishing/
+│   └── README.md
+│
+├── Day-04-Challenge-Name/
 │   └── README.md
 │
 └── ...
 ```
 
-Each challenge has its own directory containing a dedicated write-up. This keeps the documentation organized, easy to navigate, and suitable for future reference.
+Each challenge has its own directory containing a dedicated write-up. This structure keeps the documentation organized, easy to navigate, and suitable for future reference.
 
 ## Technical Areas
 
@@ -72,9 +77,10 @@ The event provides an opportunity to explore and practice different areas of cyb
 | Security Operations | Log analysis, monitoring, and threat detection |
 | Web Application Security | Vulnerability identification and security testing |
 | Digital Forensics | Evidence analysis and investigation |
-| Ethical Hacking | Reconnaissance, enumeration, and assessment |
+| Ethical Hacking | Reconnaissance, enumeration, and security assessment |
 | Incident Response | Investigation, containment, and remediation |
 | Password Security | Password strength, credential hygiene, password managers, and MFA |
+| Email Security | Phishing analysis, email headers, authentication, and social engineering |
 
 *The actual topics covered will be updated as I complete each challenge.*
 
@@ -98,6 +104,7 @@ The emphasis is on understanding the underlying concepts and documenting the inv
 - Develop familiarity with security tools and investigation workflows.
 - Strengthen Windows and Linux security knowledge.
 - Understand common attack techniques and defensive measures.
+- Improve email security and credential protection awareness.
 - Build analytical and problem-solving abilities.
 - Maintain consistent technical documentation.
 - Build a practical foundation for a career in cybersecurity.
@@ -115,8 +122,8 @@ B.Tech.Ed. Information Technology | Nepal
 
 Interested in cybersecurity, network security, security operations, threat detection, and infrastructure security.
 
-- GitHub: [@logiclinguist8989](https://github.com/logiclinguist8989)
-- Platform: [TryHackMe](https://tryhackme.com/)
+- **GitHub:** [@logiclinguist8989](https://github.com/logiclinguist8989)
+- **Platform:** [TryHackMe](https://tryhackme.com/)
 
 ---
 
