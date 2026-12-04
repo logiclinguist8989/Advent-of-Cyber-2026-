@@ -15,7 +15,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 01 | [Who's Home?](Day-01-Whos-Home/) | Windows User Account Auditing & Event Logs | Easy | Completed |
 | 02 | [Key Under the Mat](Day-02-Key-Under-the-Mat/) | Password Security & Credential Management | Easy | Completed |
 | 03 | [Gone Phishing](Day-03-Gone-Phishing/) | Phishing Analysis & Email Security | Easy | Completed |
-| 04 | Upcoming | To be updated | — | Pending |
+| 04 | [/home Alone](Day-04-Home-Alone/) | Linux CLI, System Monitoring & Web Enumeration | Easy | Completed |
 | 05 | Upcoming | To be updated | — | Pending |
 | 06 | Upcoming | To be updated | — | Pending |
 | 07 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 3 of 24 challenges completed (12.5%).
+**Current Progress:** 4 of 24 challenges completed (16.67%).
 
 ---
 
@@ -57,7 +57,7 @@ Advent-of-Cyber-2026/
 ├── Day-03-Gone-Phishing/
 │   └── README.md
 │
-├── Day-04-Challenge-Name/
+├── Day-04-Home-Alone/
 │   └── README.md
 │
 └── ...
@@ -73,9 +73,10 @@ The event provides an opportunity to explore and practice different areas of cyb
 |---|---|
 | Network Security | Network analysis, protocols, and attack techniques |
 | Windows Security | User accounts, permissions, and event logs |
-| Linux Security | System administration and security configurations |
-| Security Operations | Log analysis, monitoring, and threat detection |
-| Web Application Security | Vulnerability identification and security testing |
+| Linux Security | Command-line operations, system administration, and security configurations |
+| System Monitoring | System health checks, resource usage, service status, and log analysis |
+| Security Operations | Monitoring, threat detection, and investigation |
+| Web Application Security | Web directory enumeration, vulnerability identification, and security testing |
 | Digital Forensics | Evidence analysis and investigation |
 | Ethical Hacking | Reconnaissance, enumeration, and security assessment |
 | Incident Response | Investigation, containment, and remediation |
@@ -105,6 +106,7 @@ The emphasis is on understanding the underlying concepts and documenting the inv
 - Strengthen Windows and Linux security knowledge.
 - Understand common attack techniques and defensive measures.
 - Improve email security and credential protection awareness.
+- Develop system monitoring and troubleshooting skills.
 - Build analytical and problem-solving abilities.
 - Maintain consistent technical documentation.
 - Build a practical foundation for a career in cybersecurity.
