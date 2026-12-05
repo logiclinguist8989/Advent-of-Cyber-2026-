@@ -16,7 +16,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 02 | [Key Under the Mat](Day-02-Key-Under-the-Mat/) | Password Security & Credential Management | Easy | Completed |
 | 03 | [Gone Phishing](Day-03-Gone-Phishing/) | Phishing Analysis & Email Security | Easy | Completed |
 | 04 | [/home Alone](Day-04-Home-Alone/) | Linux CLI, System Monitoring & Web Enumeration | Easy | Completed |
-| 05 | Upcoming | To be updated | — | Pending |
+| 05 | [Open House](Day-05-Open-House/) | OSINT, Web Enumeration & Metadata Analysis | Easy | Completed |
 | 06 | Upcoming | To be updated | — | Pending |
 | 07 | Upcoming | To be updated | — | Pending |
 | 08 | Upcoming | To be updated | — | Pending |
@@ -37,8 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 4 of 24 challenges completed (16.67%).
-
+**Current Progress:** 5 of 24 challenges completed (20.83%).
 ---
 
 ## Repository Structure
@@ -60,7 +59,8 @@ Advent-of-Cyber-2026/
 ├── Day-04-Home-Alone/
 │   └── README.md
 │
-└── ...
+└── ├── Day-05-Open-House/
+│   └── README.md
 ```
 
 Each challenge has its own directory containing a dedicated write-up. This structure keeps the documentation organized, easy to navigate, and suitable for future reference.
