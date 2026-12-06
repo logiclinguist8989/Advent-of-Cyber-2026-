@@ -17,7 +17,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 03 | [Gone Phishing](Day-03-Gone-Phishing/) | Phishing Analysis & Email Security | Easy | Completed |
 | 04 | [/home Alone](Day-04-Home-Alone/) | Linux CLI, System Monitoring & Web Enumeration | Easy | Completed |
 | 05 | [Open House](Day-05-Open-House/) | OSINT, Web Enumeration & Metadata Analysis | Easy | Completed |
-| 06 | Upcoming | To be updated | — | Pending |
+| 06 | [hLLM Alone](Day-06-hLLM-Alone/) | LLM Fundamentals & AI-Assisted Security Analysis | Easy | Completed |
 | 07 | Upcoming | To be updated | — | Pending |
 | 08 | Upcoming | To be updated | — | Pending |
 | 09 | Upcoming | To be updated | — | Pending |
@@ -37,31 +37,27 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 5 of 24 challenges completed (20.83%).
+**Current Progress:** 6 of 24 challenges completed (25%).
 ---
 
 ## Repository Structure
 
 ```text
 Advent-of-Cyber-2026/
-│
 ├── README.md
-│
 ├── Day-01-Whos-Home/
 │   └── README.md
-│
 ├── Day-02-Key-Under-the-Mat/
 │   └── README.md
-│
 ├── Day-03-Gone-Phishing/
 │   └── README.md
-│
-├── Day-04-Home-Alone/
+├── Day-04/
 │   └── README.md
-│
-└── ├── Day-05-Open-House/
+├── Day-05-Open-House/
 │   └── README.md
-```
+├── Day-06-hLLM-Alone/
+│   └── README.md
+└── ...```   
 
 Each challenge has its own directory containing a dedicated write-up. This structure keeps the documentation organized, easy to navigate, and suitable for future reference.
 
