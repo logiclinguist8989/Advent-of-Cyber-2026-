@@ -2,7 +2,7 @@
 
 **A hands-on cybersecurity learning journey | TryHackMe**
 
-This repository documents my participation in **[TryHackMe Advent of Cyber 2026](https://tryhackme.com/)**, a practical cybersecurity learning event designed to develop security knowledge through daily challenges and hands-on exercises.
+This repository documents my participation in [TryHackMe Advent of Cyber 2026](https://tryhackme.com/), a practical cybersecurity learning event designed to develop security knowledge through daily challenges and hands-on exercises.
 
 Throughout this event, I document my investigations, technical approaches, findings, and key takeaways to strengthen my understanding of cybersecurity and develop practical problem-solving skills.
 
@@ -38,6 +38,19 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 24 | Upcoming | To be updated | — | Pending |
 
 **Current Progress:** 6 of 24 challenges completed (25%).
+
+---
+
+## Side Quests
+
+Alongside the daily challenges, this repository also documents additional Advent of Cyber side quests. These challenges provide opportunities to explore more advanced attack techniques and practical security scenarios.
+
+| Challenge | Focus Area | Completion | Flags |
+|---|---|:---:|:---:|
+| [SQ1: The Unwinnable Game](Side-Quest-01-The-Unwinnable-Game/) | Web Security, Command Injection & Linux Privilege Escalation | Completed | 5/5 |
+
+**Side Quest Progress:** 1 challenge completed.
+
 ---
 
 ## Repository Structure
@@ -45,21 +58,34 @@ Throughout this event, I document my investigations, technical approaches, findi
 ```text
 Advent-of-Cyber-2026/
 ├── README.md
+│
 ├── Day-01-Whos-Home/
 │   └── README.md
+│
 ├── Day-02-Key-Under-the-Mat/
 │   └── README.md
+│
 ├── Day-03-Gone-Phishing/
 │   └── README.md
-├── Day-04/
+│
+├── Day-04-Home-Alone/
 │   └── README.md
+│
 ├── Day-05-Open-House/
 │   └── README.md
+│
 ├── Day-06-hLLM-Alone/
 │   └── README.md
-└── ...```   
+│
+├── Side-Quest-01-The-Unwinnable-Game/
+│   └── README.md
+│
+└── ...
+```
 
-Each challenge has its own directory containing a dedicated write-up. This structure keeps the documentation organized, easy to navigate, and suitable for future reference.
+Each challenge has its own directory containing a dedicated write-up. Daily challenges and side quests are organized separately to keep the documentation structured and easy to navigate.
+
+---
 
 ## Technical Areas
 
@@ -72,18 +98,23 @@ The event provides an opportunity to explore and practice different areas of cyb
 | Linux Security | Command-line operations, system administration, and security configurations |
 | System Monitoring | System health checks, resource usage, service status, and log analysis |
 | Security Operations | Monitoring, threat detection, and investigation |
-| Web Application Security | Web directory enumeration, vulnerability identification, and security testing |
+| Web Application Security | Web enumeration, vulnerability identification, and security testing |
 | Digital Forensics | Evidence analysis and investigation |
 | Ethical Hacking | Reconnaissance, enumeration, and security assessment |
 | Incident Response | Investigation, containment, and remediation |
 | Password Security | Password strength, credential hygiene, password managers, and MFA |
 | Email Security | Phishing analysis, email headers, authentication, and social engineering |
+| AI & LLM Security | Language model fundamentals, AI-assisted analysis, and potential security risks |
+| Linux Privilege Escalation | SUID permissions, insecure scripts, and privilege boundaries |
+| Command Injection | Input validation, shell execution, and command injection vulnerabilities |
 
 *The actual topics covered will be updated as I complete each challenge.*
 
+---
+
 ## Documentation Approach
 
-Each daily write-up aims to cover:
+Each daily challenge and side quest write-up aims to cover:
 
 1. **Challenge Overview** — Objective and background.
 2. **Learning Objectives** — Concepts and skills explored.
@@ -95,6 +126,8 @@ Each daily write-up aims to cover:
 
 The emphasis is on understanding the underlying concepts and documenting the investigation process, rather than simply collecting challenge answers.
 
+---
+
 ## Learning Goals
 
 - Improve practical cybersecurity and network security skills.
@@ -103,15 +136,21 @@ The emphasis is on understanding the underlying concepts and documenting the inv
 - Understand common attack techniques and defensive measures.
 - Improve email security and credential protection awareness.
 - Develop system monitoring and troubleshooting skills.
+- Explore AI and LLM applications in cybersecurity.
+- Understand web vulnerabilities and Linux privilege escalation.
 - Build analytical and problem-solving abilities.
 - Maintain consistent technical documentation.
 - Build a practical foundation for a career in cybersecurity.
+
+---
 
 ## Disclaimer
 
 This repository is intended for educational and knowledge-sharing purposes. It contains personal learning notes and documentation based on authorized TryHackMe training environments.
 
 All security testing and techniques should be performed only on systems where explicit authorization has been granted.
+
+---
 
 ## About
 
