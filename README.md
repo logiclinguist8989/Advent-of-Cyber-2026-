@@ -19,7 +19,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 05 | [Open House](Day-05-Open-House/) | OSINT, Web Enumeration & Metadata Analysis | Easy | Completed |
 | 06 | [hLLM Alone](Day-06-hLLM-Alone/) | LLM Fundamentals & AI-Assisted Security Analysis | Easy | Completed |
 | 07 | [Home (Page) Alone](Day-07-Home-Page-Alone/) | Web Fundamentals & Threat Investigation | Easy | Completed |
-| 08 | Upcoming | To be updated | — | Pending |
+| 08 | [Behind Every Door](Day-08-Behind-Every-Door/) | Web Enumeration & Information Disclosure | Easy | Completed |
 | 09 | Upcoming | To be updated | — | Pending |
 | 10 | Upcoming | To be updated | — | Pending |
 | 11 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 7 of 24 challenges completed (29.17%).
+**Current Progress:** 8 of 24 challenges completed (33.33%).
 
 ---
 
@@ -80,8 +80,10 @@ Advent-of-Cyber-2026/
 ├── Side-Quest-01-The-Unwinnable-Game/
 │   └── README.md
 │
-└├── Day-07-Home-Page-Alone/
+├── Day-07-Home-Page-Alone/
 │   └── README.md...
+├── Day-08-Behind-Every-Door/
+│   └── README.md
 ```
 
 Each challenge has its own directory containing a dedicated write-up. Daily challenges and side quests are organized separately to keep the documentation structured and easy to navigate.
