@@ -20,7 +20,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 06 | [hLLM Alone](Day-06-hLLM-Alone/) | LLM Fundamentals & AI-Assisted Security Analysis | Easy | Completed |
 | 07 | [Home (Page) Alone](Day-07-Home-Page-Alone/) | Web Fundamentals & Threat Investigation | Easy | Completed |
 | 08 | [Behind Every Door](Day-08-Behind-Every-Door/) | Web Enumeration & Information Disclosure | Easy | Completed |
-| 09 | Upcoming | To be updated | — | Pending |
+| 09 | [Next Door Neighbour](Day-09-Next-Door-Neighbour/) | IDOR, Broken Access Control & Web Application Security | Easy | Completed |
 | 10 | Upcoming | To be updated | — | Pending |
 | 11 | Upcoming | To be updated | — | Pending |
 | 12 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 8 of 24 challenges completed (33.33%).
+**Current Progress:** 9 of 24 challenges completed (37.50%).
 
 ---
 
@@ -57,6 +57,7 @@ Alongside the daily challenges, this repository also documents additional Advent
 
 ```text
 Advent-of-Cyber-2026/
+│
 ├── README.md
 │
 ├── Day-01-Whos-Home/
@@ -77,13 +78,22 @@ Advent-of-Cyber-2026/
 ├── Day-06-hLLM-Alone/
 │   └── README.md
 │
-├── Side-Quest-01-The-Unwinnable-Game/
+├── Day-07-Home-Page-Alone/
 │   └── README.md
 │
-├── Day-07-Home-Page-Alone/
-│   └── README.md...
 ├── Day-08-Behind-Every-Door/
 │   └── README.md
+│
+├── Day-09-Next-Door-Neighbour/
+│   ├── README.md
+│   └── screenshots/
+│       ├── 01-login-portal.svg
+│       ├── 02-mcskidy-account.svg
+│       ├── 03-emeka-vane-account.svg
+│       └── 04-wendell-barlowe-flag.svg
+│
+└── Side-Quest-01-The-Unwinnable-Game/
+    └── README.md
 ```
 
 Each challenge has its own directory containing a dedicated write-up. Daily challenges and side quests are organized separately to keep the documentation structured and easy to navigate.
@@ -102,6 +112,7 @@ The event provides an opportunity to explore and practice different areas of cyb
 | System Monitoring | System health checks, resource usage, service status, and log analysis |
 | Security Operations | Monitoring, threat detection, and investigation |
 | Web Application Security | Web enumeration, vulnerability identification, and security testing |
+| Broken Access Control | Authorization weaknesses, IDOR, and unauthorized resource access |
 | Digital Forensics | Evidence analysis and investigation |
 | Ethical Hacking | Reconnaissance, enumeration, and security assessment |
 | Incident Response | Investigation, containment, and remediation |
@@ -110,6 +121,7 @@ The event provides an opportunity to explore and practice different areas of cyb
 | AI & LLM Security | Language model fundamentals, AI-assisted analysis, and potential security risks |
 | Linux Privilege Escalation | SUID permissions, insecure scripts, and privilege boundaries |
 | Command Injection | Input validation, shell execution, and command injection vulnerabilities |
+| OSINT | Public information gathering, metadata analysis, and digital footprint investigation |
 
 *The actual topics covered will be updated as I complete each challenge.*
 
@@ -140,7 +152,9 @@ The emphasis is on understanding the underlying concepts and documenting the inv
 - Improve email security and credential protection awareness.
 - Develop system monitoring and troubleshooting skills.
 - Explore AI and LLM applications in cybersecurity.
-- Understand web vulnerabilities and Linux privilege escalation.
+- Understand web vulnerabilities and access-control weaknesses.
+- Develop OSINT and digital investigation skills.
+- Improve understanding of Linux privilege escalation and command injection.
 - Build analytical and problem-solving abilities.
 - Maintain consistent technical documentation.
 - Build a practical foundation for a career in cybersecurity.
