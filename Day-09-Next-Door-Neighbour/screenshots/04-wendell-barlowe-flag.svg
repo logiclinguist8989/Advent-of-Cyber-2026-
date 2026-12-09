@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif">
+  <rect width="960" height="660" fill="#f5f2eb" />
+  
+  <rect x="0" y="0" width="960" height="44" fill="#e6e1d6" />
+  <circle cx="22" cy="22" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="22" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="22" r="6" fill="#27c93f" />
+  <rect x="90" y="9" width="780" height="26" rx="13" fill="#ffffff" stroke="#cfc8b8" />
+  <text x="108" y="26" font-size="12" fill="#8a5a00" font-weight="600">Not Secure</text>
+  <text x="182" y="26" font-size="12" fill="#333333">http://10.49.158.115/account.php?user_id=1</text>
+
+  
+  <rect x="0" y="44" width="960" height="86" fill="#faf8f3" stroke="#dcd6c8" />
+  <text x="105" y="86" font-size="26" font-weight="700" fill="#1c1b18" font-family="Georgia, serif">The Wareville Gazette</text>
+  <text x="106" y="106" font-size="11" letter-spacing="2.5" fill="#6e6a60">SUBSCRIBER PORTAL</text>
+  <text x="815" y="92" font-size="13" fill="#7f1d1d" font-weight="500">Sign out</text>
+
+  
+  <rect x="105" y="155" width="750" height="425" rx="6" fill="#ffffff" stroke="#e2ddd2" />
+  <text x="140" y="205" font-size="26" font-weight="700" fill="#1c1b18" font-family="Georgia, serif">Wendell Barlowe</text>
+  <text x="140" y="231" font-size="14" fill="#6e6a60">Subscriber reference 1</text>
+
+  <text x="140" y="272" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">SUBSCRIPTION</text>
+  <text x="345" y="272" font-size="14" fill="#1c1b18">Staff account, Head of Security</text>
+
+  <text x="140" y="306" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">EMAIL</text>
+  <text x="345" y="306" font-size="14" fill="#1c1b18">wendell.barlowe@gazette.thm</text>
+
+  <text x="140" y="340" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">DELIVERY ADDRESS</text>
+  <text x="345" y="340" font-size="14" fill="#1c1b18">2 Quay Cottages, Wareville</text>
+
+  <text x="140" y="374" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">MEMBER SINCE</text>
+  <text x="345" y="374" font-size="14" fill="#1c1b18">March 2004</text>
+
+  
+  <rect x="140" y="398" width="680" height="162" fill="#f3f1ec" />
+  <rect x="140" y="398" width="4" height="162" fill="#6e6a60" />
+  <text x="158" y="420" font-size="10" font-weight="700" letter-spacing="1.2" fill="#555249">PRIVATE ACCOUNT NOTES</text>
+  <text x="158" y="444" font-size="12.5" fill="#2b2924">Reminder to self: the pattern is the same in every case. Every household that clicked had</text>
+  <text x="158" y="462" font-size="12.5" fill="#2b2924">somebody named on our own staff page, and every one of those emails quoted something the</text>
+  <text x="158" y="480" font-size="12.5" fill="#2b2924">Gazette had already published itself. Whoever is doing this read the town first and then</text>
+  <text x="158" y="498" font-size="12.5" fill="#2b2924">wrote to it. I have put that to the council twice now and been told both times not to alarm</text>
+  <text x="158" y="516" font-size="12.5" fill="#2b2924">anyone.</text>
+  <text x="158" y="546" font-size="13" font-weight="700" fill="#1c1b18">Portal recovery key: THM{n3v3r_ch3ck3d_th3_t1ck3t}</text>
+
+  <text x="105" y="618" font-size="12" fill="#7a756a">The Wareville Gazette, 4 Harbour Row, Wareville.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif">
+  <rect width="960" height="620" fill="#f5f2eb" />
+  
+  <rect x="0" y="0" width="960" height="44" fill="#e6e1d6" />
+  <circle cx="22" cy="22" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="22" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="22" r="6" fill="#27c93f" />
+  <rect x="90" y="9" width="780" height="26" rx="13" fill="#ffffff" stroke="#cfc8b8" />
+  <text x="108" y="26" font-size="12" fill="#8a5a00" font-weight="600">Not Secure</text>
+  <text x="182" y="26" font-size="12" fill="#333333">http://10.49.158.115/account.php?user_id=53</text>
+
+  
+  <rect x="0" y="44" width="960" height="86" fill="#faf8f3" stroke="#dcd6c8" />
+  <text x="105" y="86" font-size="26" font-weight="700" fill="#1c1b18" font-family="Georgia, serif">The Wareville Gazette</text>
+  <text x="106" y="106" font-size="11" letter-spacing="2.5" fill="#6e6a60">SUBSCRIBER PORTAL</text>
+  <text x="815" y="92" font-size="13" fill="#7f1d1d" font-weight="500">Sign out</text>
+
+  
+  <rect x="105" y="160" width="750" height="350" rx="6" fill="#ffffff" stroke="#e2ddd2" />
+  <text x="140" y="212" font-size="26" font-weight="700" fill="#1c1b18" font-family="Georgia, serif">Emeka Vane</text>
+  <text x="140" y="238" font-size="14" fill="#6e6a60">Subscriber reference 53</text>
+
+  <text x="140" y="280" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">SUBSCRIPTION</text>
+  <text x="345" y="280" font-size="14" fill="#1c1b18">Print and online</text>
+
+  <text x="140" y="316" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">EMAIL</text>
+  <text x="345" y="316" font-size="14" fill="#1c1b18">emeka.vane@wareville.thm</text>
+
+  <text x="140" y="352" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">DELIVERY ADDRESS</text>
+  <text x="345" y="352" font-size="14" fill="#1c1b18">40 The Slipway, Wareville</text>
+
+  <text x="140" y="388" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8a857a">MEMBER SINCE</text>
+  <text x="345" y="388" font-size="14" fill="#1c1b18">2014</text>
+
+  
+  <rect x="140" y="415" width="680" height="72" fill="#f3f1ec" />
+  <rect x="140" y="415" width="4" height="72" fill="#6e6a60" />
+  <text x="158" y="438" font-size="10" font-weight="700" letter-spacing="1.2" fill="#555249">PRIVATE ACCOUNT NOTES</text>
+  <text x="158" y="464" font-size="13" fill="#2b2924">Renewal reminder sent. No outstanding balance.</text>
+
+  <text x="105" y="565" font-size="12" fill="#7a756a">The Wareville Gazette, 4 Harbour Row, Wareville.</text>
+</svg>

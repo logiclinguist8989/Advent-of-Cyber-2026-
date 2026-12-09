@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif">
+  <rect width="960" height="620" fill="#f5f2eb" />
+  
+  <rect x="0" y="0" width="960" height="44" fill="#e6e1d6" />
+  <circle cx="22" cy="22" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="22" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="22" r="6" fill="#27c93f" />
+  <rect x="90" y="9" width="780" height="26" rx="13" fill="#ffffff" stroke="#cfc8b8" />
+  <text x="108" y="26" font-size="12" fill="#8a5a00" font-weight="600">Not Secure</text>
+  <text x="182" y="26" font-size="12" fill="#333333">http://10.49.158.115</text>
+
+  
+  <rect x="0" y="44" width="960" height="86" fill="#faf8f3" stroke="#dcd6c8" />
+  <text x="120" y="86" font-size="26" font-weight="700" fill="#1c1b18" font-family="Georgia, serif">The Wareville Gazette</text>
+  <text x="121" y="106" font-size="11" letter-spacing="2.5" fill="#6e6a60">SUBSCRIBER PORTAL</text>
+
+  
+  <rect x="120" y="165" width="720" height="340" rx="6" fill="#ffffff" stroke="#e2ddd2" />
+  <text x="156" y="218" font-size="24" font-weight="700" fill="#1c1b18">Sign in</text>
+  <text x="156" y="244" font-size="14" fill="#666258">Manage your Gazette subscription</text>
+
+  <text x="156" y="284" font-size="11" font-weight="700" letter-spacing="1" fill="#555249">USERNAME</text>
+  <rect x="156" y="294" width="648" height="40" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+  <line x1="168" y1="304" x2="168" y2="324" stroke="#111111" stroke-width="1.5" />
+
+  <text x="156" y="360" font-size="11" font-weight="700" letter-spacing="1" fill="#555249">PASSWORD</text>
+  <rect x="156" y="370" width="648" height="40" rx="4" fill="#ffffff" stroke="#d1ccc0" />
+
+  <rect x="156" y="432" width="96" height="38" rx="4" fill="#7f1d1d" />
+  <text x="204" y="456" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Sign in</text>
+
+  <text x="120" y="565" font-size="12" fill="#7a756a">The Wareville Gazette, 4 Harbour Row, Wareville.</text>
+</svg>
