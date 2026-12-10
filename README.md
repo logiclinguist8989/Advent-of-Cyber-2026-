@@ -21,7 +21,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 07 | [Home (Page) Alone](Day-07-Home-Page-Alone/) | Web Fundamentals & Threat Investigation | Easy | Completed |
 | 08 | [Behind Every Door](Day-08-Behind-Every-Door/) | Web Enumeration & Information Disclosure | Easy | Completed |
 | 09 | [Next Door Neighbour](Day-09-Next-Door-Neighbour/) | IDOR, Broken Access Control & Web Application Security | Easy | Completed |
-| 10 | Upcoming | To be updated | — | Pending |
+| 10 | [Let Myself In](Day-10-Let-Myself-In/) | SQL Injection, Authentication Bypass & Parameterised Queries | Easy | Completed |
 | 11 | Upcoming | To be updated | — | Pending |
 | 12 | Upcoming | To be updated | — | Pending |
 | 13 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 9 of 24 challenges completed (37.50%).
+**Current Progress:** 10 of 24 challenges completed (41.67%).
 
 ---
 
@@ -92,6 +92,8 @@ Advent-of-Cyber-2026/
 │       ├── 03-emeka-vane-account.svg
 │       └── 04-wendell-barlowe-flag.svg
 │
+├── Day-10-Let-Myself-In/
+│   └── README.md
 └── Side-Quest-01-The-Unwinnable-Game/
     └── README.md
 ```
