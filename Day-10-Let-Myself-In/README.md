@@ -87,6 +87,11 @@ The challenge provides the Bank of Wareville Admin Portal in a split-screen lab 
 
 1. Open the Bank of Wareville Admin Portal from the TryHackMe room.
 2. Inspect the login form and the **Query Preview** panel.
+
+   ![Figure 1: Bank of Wareville Admin Portal login form with the live Query Preview panel](images/bank-of-wareville-login.svg)
+
+   *Figure 1: The login form and Query Preview, which shows how username and password input is concatenated into the SQL query.*
+
 3. Enter sample values in the username and password fields and observe how the application builds its SQL query.
 4. Enter the following payload in the username field:
 
@@ -97,6 +102,14 @@ The challenge provides the Bank of Wareville Admin Portal in a split-screen lab 
 5. Submit the login form in the authorised lab environment.
 6. The vulnerable application allows access to the **Bank of Wareville Admin Dashboard** without the expected password verification.
 7. Retrieve the challenge flag and inspect the GET Bandits' Operation Files and the query comparison shown in the lab.
+
+   ![Figure 2: Access Granted dashboard showing the captured flag and the start of the GET Bandits operation files](images/bank-of-wareville-flag.svg)
+
+   *Figure 2: The authentication bypass succeeds and the dashboard displays the flag.*
+
+   ![Figure 3: GET Bandits operation files table and the "How to Fix This" vulnerable code comparison](images/bank-of-wareville-dashboard.svg)
+
+   *Figure 3: The GET Bandits operation files (SQLi attempts against Town Hall Records, the TBFC HR Portal and the Bank of Wareville) and the vulnerable query shown in the "How to Fix This" section.*
 
 ## Answers and Flag
 
