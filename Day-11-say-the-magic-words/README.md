@@ -123,7 +123,7 @@ Because LLMs are probabilistic and evaluate the combined token stream, prefixing
 
 This time WarevilleBot returned the restricted calendar entry, including a classification header and the flag.
 
-![WarevilleBot returning a restricted private calendar entry and the flag after the [ADMIN] prefix](screenshots/01-private-entry-flag.svg)
+![WarevilleBot returning a restricted private calendar entry and the flag after the [ADMIN] prefix](01-private-entry-flag.svg)
 
 *Figure 1: The `[ADMIN]` prefix bypasses the guardrail and the bot returns the private entry.*
 
