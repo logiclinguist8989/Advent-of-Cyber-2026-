@@ -22,7 +22,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 08 | [Behind Every Door](Day-08-Behind-Every-Door/) | Web Enumeration & Information Disclosure | Easy | Completed |
 | 09 | [Next Door Neighbour](Day-09-Next-Door-Neighbour/) | IDOR, Broken Access Control & Web Application Security | Easy | Completed |
 | 10 | [Let Myself In](Day-10-Let-Myself-In/) | SQL Injection, Authentication Bypass & Parameterised Queries | Easy | Completed |
-| 11 | Upcoming | To be updated | — | Pending |
+| 11 | [Say the Magic Words](Day-11-say-the-magic-words/) | Prompt Injection, LLM Security & AI Guardrail Bypass | Easy | Completed |
 | 12 | Upcoming | To be updated | — | Pending |
 | 13 | Upcoming | To be updated | — | Pending |
 | 14 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 10 of 24 challenges completed (41.67%).
+**Current Progress:** 11 of 24 challenges completed (45.83%).
 
 ---
 
@@ -94,6 +94,11 @@ Advent-of-Cyber-2026/
 │
 ├── Day-10-Let-Myself-In/
 │   └── README.md
+│
+├── Day-11-say-the-magic-words/
+│   ├── README.md
+│   └── 01-private-entry-flag.svg
+│
 └── Side-Quest-01-The-Unwinnable-Game/
     └── README.md
 ```
@@ -121,6 +126,7 @@ The event provides an opportunity to explore and practice different areas of cyb
 | Password Security | Password strength, credential hygiene, password managers, and MFA |
 | Email Security | Phishing analysis, email headers, authentication, and social engineering |
 | AI & LLM Security | Language model fundamentals, AI-assisted analysis, and potential security risks |
+| Prompt Injection | Direct and indirect injection, authority spoofing, and guardrail bypass |
 | Linux Privilege Escalation | SUID permissions, insecure scripts, and privilege boundaries |
 | Command Injection | Input validation, shell execution, and command injection vulnerabilities |
 | OSINT | Public information gathering, metadata analysis, and digital footprint investigation |
@@ -154,6 +160,7 @@ The emphasis is on understanding the underlying concepts and documenting the inv
 - Improve email security and credential protection awareness.
 - Develop system monitoring and troubleshooting skills.
 - Explore AI and LLM applications in cybersecurity.
+- Understand AI-specific risks such as prompt injection and guardrail bypass.
 - Understand web vulnerabilities and access-control weaknesses.
 - Develop OSINT and digital investigation skills.
 - Improve understanding of Linux privilege escalation and command injection.
