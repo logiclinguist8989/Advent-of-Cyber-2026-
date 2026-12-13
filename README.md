@@ -23,7 +23,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 09 | [Next Door Neighbour](Day-09-Next-Door-Neighbour/) | IDOR, Broken Access Control & Web Application Security | Easy | Completed |
 | 10 | [Let Myself In](Day-10-Let-Myself-In/) | SQL Injection, Authentication Bypass & Parameterised Queries | Easy | Completed |
 | 11 | [Say the Magic Words](Day-11-say-the-magic-words/) | Prompt Injection, LLM Security & AI Guardrail Bypass | Easy | Completed |
-| 12 | Upcoming | To be updated | — | Pending |
+| 12 | [Last Cookie Standing](Day-12-Last-Cookie-Standing/) | Race Conditions, TOCTOU & Web Application Security | Easy | Completed |
 | 13 | Upcoming | To be updated | — | Pending |
 | 14 | Upcoming | To be updated | — | Pending |
 | 15 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 11 of 24 challenges completed (45.83%).
+**Current Progress:** 12 of 24 challenges completed (50%).
 
 ---
 
@@ -99,6 +99,9 @@ Advent-of-Cyber-2026/
 │   ├── README.md
 │   └── 01-private-entry-flag.svg
 │
+├── Day-12-Last-Cookie-Standing/
+│   └── README.md
+│
 └── Side-Quest-01-The-Unwinnable-Game/
     └── README.md
 ```
@@ -130,7 +133,9 @@ The event provides an opportunity to explore and practice different areas of cyb
 | Linux Privilege Escalation | SUID permissions, insecure scripts, and privilege boundaries |
 | Command Injection | Input validation, shell execution, and command injection vulnerabilities |
 | OSINT | Public information gathering, metadata analysis, and digital footprint investigation |
-
+| Race Conditions | Concurrent requests, TOCTOU vulnerabilities, and synchronization |
+| Database Security | Transactions, row-level locking, atomic updates, and uniqueness constraints |
+| API Security | HTTP methods, idempotency, and secure state-changing operations |
 *The actual topics covered will be updated as I complete each challenge.*
 
 ---
