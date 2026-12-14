@@ -24,7 +24,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 10 | [Let Myself In](Day-10-Let-Myself-In/) | SQL Injection, Authentication Bypass & Parameterised Queries | Easy | Completed |
 | 11 | [Say the Magic Words](Day-11-say-the-magic-words/) | Prompt Injection, LLM Security & AI Guardrail Bypass | Easy | Completed |
 | 12 | [Last Cookie Standing](Day-12-Last-Cookie-Standing/) | Race Conditions, TOCTOU & Web Application Security | Easy | Completed |
-| 13 | Upcoming | To be updated | — | Pending |
+| 13 | [Neighbourhood Watch](Day-13-Neighbourhood-Watch/) | SOC Fundamentals, SIEM & Alert Investigation | Easy | Completed |
 | 14 | Upcoming | To be updated | — | Pending |
 | 15 | Upcoming | To be updated | — | Pending |
 | 16 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Current Progress:** 12 of 24 challenges completed (50%).
+**Progress: 13 of 24 challenges completed (54.17%).
 
 ---
 
@@ -100,6 +100,9 @@ Advent-of-Cyber-2026/
 │   └── 01-private-entry-flag.svg
 │
 ├── Day-12-Last-Cookie-Standing/
+│   └── README.md
+│
+├── Day-13-Neighbourhood-Watch/
 │   └── README.md
 │
 └── Side-Quest-01-The-Unwinnable-Game/
