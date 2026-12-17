@@ -25,9 +25,9 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 11 | [Say the Magic Words](Day-11-say-the-magic-words/) | Prompt Injection, LLM Security & AI Guardrail Bypass | Easy | Completed |
 | 12 | [Last Cookie Standing](Day-12-Last-Cookie-Standing/) | Race Conditions, TOCTOU & Web Application Security | Easy | Completed |
 | 13 | [Neighbourhood Watch](Day-13-Neighbourhood-Watch/) | SOC Fundamentals, SIEM & Alert Investigation | Easy | Completed |
-| 14 | Upcoming | To be updated | — | Pending |
-| 15 | Upcoming | To be updated | — | Pending |
-| 16 | Upcoming | To be updated | — | Pending |
+| 14 | [The Pickpocket](Day-14-The-Pickpocket/) | Malware Awareness, Info Stealers & Credential Security | Easy | Completed |
+| 15 | [Who Turned Out the Lights?](Day-15-Who-Turned-Out-the-Lights/) | Network Traffic Analysis, Wireshark & HTTP Investigation | Easy | Completed |
+| 16 | [Footprints in the Snow](Day-16-Footprints-in-the-Snow/) | SSH Security, Brute-Force Detection & Linux Log Analysis | Easy | Completed |
 | 17 | Upcoming | To be updated | — | Pending |
 | 18 | Upcoming | To be updated | — | Pending |
 | 19 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Progress: 13 of 24 challenges completed (54.17%).
+**Progress: 16 of 24 challenges completed (66.67%).**
 
 ---
 
@@ -105,6 +105,15 @@ Advent-of-Cyber-2026/
 ├── Day-13-Neighbourhood-Watch/
 │   └── README.md
 │
+├── Day-14-The-Pickpocket/
+│   └── README.md
+│
+├── Day-15-Who-Turned-Out-the-Lights/
+│   └── README.md
+│
+├── Day-16-Footprints-in-the-Snow/
+│   └── README.md
+│
 └── Side-Quest-01-The-Unwinnable-Game/
     └── README.md
 ```
@@ -119,11 +128,17 @@ The event provides an opportunity to explore and practice different areas of cyb
 
 | Area | Learning Focus |
 |---|---|
-| Network Security | Network analysis, protocols, and attack techniques |
+| Network Security | Network analysis, protocols, traffic inspection, and attack techniques |
+| Network Traffic Analysis | Packet inspection, PCAP analysis, HTTP streams, and Wireshark |
 | Windows Security | User accounts, permissions, and event logs |
 | Linux Security | Command-line operations, system administration, and security configurations |
+| SSH Security | Remote authentication, SSH configuration, and secure access |
 | System Monitoring | System health checks, resource usage, service status, and log analysis |
-| Security Operations | Monitoring, threat detection, and investigation |
+| Security Operations | Monitoring, threat detection, SIEM, alert triage, and investigation |
+| Malware Analysis | Malware fundamentals, information stealers, and credential theft |
+| Credential Security | Password management, MFA, authentication, and credential protection |
+| Brute-Force Detection | SSH authentication failures, password guessing, and suspicious login patterns |
+| Linux Log Analysis | Authentication logs, event correlation, source IP identification, and timestamps |
 | Web Application Security | Web enumeration, vulnerability identification, and security testing |
 | Broken Access Control | Authorization weaknesses, IDOR, and unauthorized resource access |
 | Digital Forensics | Evidence analysis and investigation |
@@ -139,6 +154,7 @@ The event provides an opportunity to explore and practice different areas of cyb
 | Race Conditions | Concurrent requests, TOCTOU vulnerabilities, and synchronization |
 | Database Security | Transactions, row-level locking, atomic updates, and uniqueness constraints |
 | API Security | HTTP methods, idempotency, and secure state-changing operations |
+
 *The actual topics covered will be updated as I complete each challenge.*
 
 ---
@@ -165,7 +181,9 @@ The emphasis is on understanding the underlying concepts and documenting the inv
 - Develop familiarity with security tools and investigation workflows.
 - Strengthen Windows and Linux security knowledge.
 - Understand common attack techniques and defensive measures.
-- Improve email security and credential protection awareness.
+- Improve network traffic analysis and packet inspection skills.
+- Develop SSH security and Linux authentication log analysis skills.
+- Improve malware awareness and credential protection practices.
 - Develop system monitoring and troubleshooting skills.
 - Explore AI and LLM applications in cybersecurity.
 - Understand AI-specific risks such as prompt injection and guardrail bypass.
