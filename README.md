@@ -28,8 +28,8 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 14 | [The Pickpocket](Day-14-The-Pickpocket/) | Malware Awareness, Info Stealers & Credential Security | Easy | Completed |
 | 15 | [Who Turned Out the Lights?](Day-15-Who-Turned-Out-the-Lights/) | Network Traffic Analysis, Wireshark & HTTP Investigation | Easy | Completed |
 | 16 | [Footprints in the Snow](Day-16-Footprints-in-the-Snow/) | SSH Security, Brute-Force Detection & Linux Log Analysis | Easy | Completed |
-| 17 | Upcoming | To be updated | — | Pending |
-| 18 | Upcoming | To be updated | — | Pending |
+| 17 | [Unwrap the Evidence](Day-17-Unwrap-the-Evidence/) | Digital Forensics, File Signatures & Embedded Archive Analysis | Easy | Completed |
+| 18 | [Homemade](Day-18-Homemade/) | Living Off the Land, Windows Event Logs & DFIR | Medium | Completed |
 | 19 | Upcoming | To be updated | — | Pending |
 | 20 | Upcoming | To be updated | — | Pending |
 | 21 | Upcoming | To be updated | — | Pending |
@@ -37,7 +37,7 @@ Throughout this event, I document my investigations, technical approaches, findi
 | 23 | Upcoming | To be updated | — | Pending |
 | 24 | Upcoming | To be updated | — | Pending |
 
-**Progress: 16 of 24 challenges completed (66.67%).**
+**Progress: 18 of 24 challenges completed (75%).**
 
 ---
 
@@ -114,6 +114,12 @@ Advent-of-Cyber-2026/
 ├── Day-16-Footprints-in-the-Snow/
 │   └── README.md
 │
+├── Day-17-Unwrap-the-Evidence/
+│   └── README.md
+│
+├── Day-18-Homemade/
+│   └── README.md
+│
 └── Side-Quest-01-The-Unwinnable-Game/
     └── README.md
 ```
@@ -130,7 +136,7 @@ The event provides an opportunity to explore and practice different areas of cyb
 |---|---|
 | Network Security | Network analysis, protocols, traffic inspection, and attack techniques |
 | Network Traffic Analysis | Packet inspection, PCAP analysis, HTTP streams, and Wireshark |
-| Windows Security | User accounts, permissions, and event logs |
+| Windows Security | User accounts, permissions, Windows utilities, and event logs |
 | Linux Security | Command-line operations, system administration, and security configurations |
 | SSH Security | Remote authentication, SSH configuration, and secure access |
 | System Monitoring | System health checks, resource usage, service status, and log analysis |
@@ -139,9 +145,14 @@ The event provides an opportunity to explore and practice different areas of cyb
 | Credential Security | Password management, MFA, authentication, and credential protection |
 | Brute-Force Detection | SSH authentication failures, password guessing, and suspicious login patterns |
 | Linux Log Analysis | Authentication logs, event correlation, source IP identification, and timestamps |
+| Windows Event Log Analysis | Process creation, event correlation, and Windows activity investigation |
+| Digital Forensics | Evidence analysis, file signatures, embedded data, and archive extraction |
+| DFIR | Digital forensics, incident investigation, evidence correlation, and response |
+| Living Off the Land (LOTL) | Abuse of legitimate system binaries, scripts, and administrative utilities |
+| PowerShell Security | Script execution, encoded commands, logging, and suspicious activity detection |
+| Persistence Detection | Scheduled tasks, logon triggers, and suspicious execution mechanisms |
 | Web Application Security | Web enumeration, vulnerability identification, and security testing |
 | Broken Access Control | Authorization weaknesses, IDOR, and unauthorized resource access |
-| Digital Forensics | Evidence analysis and investigation |
 | Ethical Hacking | Reconnaissance, enumeration, and security assessment |
 | Incident Response | Investigation, containment, and remediation |
 | Password Security | Password strength, credential hygiene, password managers, and MFA |
@@ -190,6 +201,9 @@ The emphasis is on understanding the underlying concepts and documenting the inv
 - Understand web vulnerabilities and access-control weaknesses.
 - Develop OSINT and digital investigation skills.
 - Improve understanding of Linux privilege escalation and command injection.
+- Develop Windows forensic investigation and event log analysis skills.
+- Understand Living Off the Land techniques and suspicious system utility abuse.
+- Improve detection of persistence mechanisms and suspicious process activity.
 - Build analytical and problem-solving abilities.
 - Maintain consistent technical documentation.
 - Build a practical foundation for a career in cybersecurity.
